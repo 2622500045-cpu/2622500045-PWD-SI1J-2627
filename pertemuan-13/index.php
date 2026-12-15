@@ -277,7 +277,7 @@ $statusAktif = true;
 $catatanTambahan = null;
 
 const NAMA_MATA_KULIAH = "Pemrograman Web Dasar";
-const PROFIL_GITHUB = "satpamal";
+const PROFIL_GITHUB = "2622500045-cpu";
 
 // Bagian 2: Operator
 $batasSemester = 8;
