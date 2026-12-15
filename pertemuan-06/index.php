@@ -10,7 +10,7 @@ $ipk = 0.0;
 $statusAktif = true; 
 $catatanTambahan = null; 
 const NAMA_MATA_KULIAH = "Pemrograman Web Dasar"; 
-const PROFIL_GITHUB = "Rian"; 
+const PROFIL_GITHUB = "2622500045-cpu/2622500045-PWD-SI1J-2627"; 
 $batasSemester = 8; 
 $sisaSemester = $batasSemester - $semester;
 $semesterValid = $semester >= 1 && $semester <= $batasSemester; 

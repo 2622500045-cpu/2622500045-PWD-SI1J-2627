@@ -50,7 +50,7 @@ $skills = [
         </p>
         <!-- Social / Contact Icons -->
         <div class="profile-social-links">
-          <a href="https://github.com" target="_blank" class="social-btn" title="GitHub Profile">GH</a>
+          <a href="https://github.com/2622500045-cpu/2622500045-PWD-SI1J-2627" target="_blank" class="social-btn" title="GitHub Profile">GH</a>
           <a href="https://linkedin.com" target="_blank" class="social-btn" title="LinkedIn Profile">IN</a>
           <a href="mailto:<?php echo $biodata['Email Akademik']; ?>" class="social-btn" title="Kirim Email">✉️</a>
           <a href="https://wa.me/6281234567890" target="_blank" class="social-btn" title="WhatsApp Chat">WA</a>
